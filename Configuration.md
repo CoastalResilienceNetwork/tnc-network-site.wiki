@@ -16,7 +16,9 @@ An array of coordinates to set the initial map center.
 
 #### initialMapZoom
 
-A number to set the map's initial zoom level.
+A number to set the map's initial zoom level. 
+
+To ensure tiles display correctly, the zoom level should be within the range of `baseMapTilesMinZoom` and `baseMapTilesMaxZoom`.
 
 *Example*
 
@@ -96,7 +98,7 @@ Each region object is defined with the following properties:
 | `description` | string | A string used as the region's description. |
 | `image` | string | A string designating a path to the region's image in [assets/images/locations](https://github.com/CoastalResilienceNetwork/tnc-network-site/tree/develop/src/assets/images/locations). |
 | `mapCenter` | array | An array of coordinates used as the region's map center. |
-| `mapZoom` | number | A number which sets the region's map zoom level. |
+| `mapZoom` | number | A number which sets the region's map zoom level, set within the range of the config's `baseMapTilesMinZoom` and `baseMapTilesMaxZoom`. |
 | `subregions` | array | An array of subregion objects which configure the region sidebar's subregion items. |
 
 Each subregion object is defined with the following properties:
