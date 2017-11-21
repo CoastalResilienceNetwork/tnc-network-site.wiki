@@ -96,7 +96,7 @@ Each region object is defined with the following properties:
 | --- | --- | --- |
 | `title` | string | A string designating the region's title. |
 | `description` | string | A string used as the region's description. |
-| `image` | string | A string designating a path to the region's image in [assets/images/locations](https://github.com/CoastalResilienceNetwork/tnc-network-site/tree/develop/src/assets/images/locations). |
+| `image` | string | A string designating the filename for the region's image in [assets/images/locations](https://github.com/CoastalResilienceNetwork/tnc-network-site/tree/develop/src/assets/images/locations). |
 | `mapCenter` | array | An array of coordinates used as the region's map center. |
 | `mapZoom` | number | A number which sets the region's map zoom level, set within the range of the config's `baseMapTilesMinZoom` and `baseMapTilesMaxZoom`. |
 | `subregions` | array | An array of subregion objects which configure the region sidebar's subregion items. |
@@ -107,7 +107,7 @@ Each subregion object is defined with the following properties:
 | --- | --- | --- |
 | `title` | string | A string used as the subregion's title. |
 | `description` | string | A string used as the subregion's description. |
-| `image` | string | A string designating a path to the subregion's image in [assets/images/locations](https://github.com/CoastalResilienceNetwork/tnc-network-site/tree/develop/src/assets/images/locations). |
+| `image` | string | A string designating the filename for the subregion's image in [assets/images/locations](https://github.com/CoastalResilienceNetwork/tnc-network-site/tree/develop/src/assets/images/locations). |
 | `mapUrl` | string | A string used as the link to the subregion site. |
 | `mapCenter` | array | An array of coordinates which plots the subregion's center as a marker on the Network Site map. |
 
@@ -118,21 +118,21 @@ Each subregion object is defined with the following properties:
     {
         "title": "Australia",
         "description": "The nation’s high level of biodiversity classifies it as one of 17 of the ‘megadiversity’ countries in the world, holding roughly two thirds of the world’s biodiversity. Climate adaptation strategies in Australia focus largely on coastal habitat restoration.",
-        "image": "assets/images/locations/australia.svg",
+        "image": "australia.svg",
         "mapCenter": [-30.00, 130.00],
         "mapZoom": 4,
         "subregions": [
             {
                 "title": "Victoria",
                 "description": "The temperate southern coast of Australia is home to hundreds of bays and estuaries containing important habitats like shellfish reefs, mangrove forests, seagrass beds and saltmarshes. The Nature Conservancy Australia is working to repair these coastal habitats and restore their critical natural services with a current focus on shellfish reef restoration.",
-                "image": "assets/images/locations/victoria-australia.svg",
+                "image": "victoria-australia.svg",
                 "mapUrl": "http://coastalresilience.org/project/victoria-australia/",
                 "mapCenter": [-37.81, 144.96]
             },
             {
                 "title": "Western Australia",
                 "description": "Restoration of marine habitats in the Peel region of Western Australia begins with outreach and data collection in order to visualize and prioritize efforts to protect valuable mangroves, salt marches, seagrasses, and shellfish reefs. This project in the Peel-Harvey estuary launches in March, 2018, with a series of workshops on different approaches to restore these marine habitats.",
-                "image": "assets/images/locations/western-australia.svg",
+                "image": "western-australia.svg",
                 "mapUrl": "http://coastalresilience.org/project/western-australia/",
                 "mapCenter": [-31.95, 115.86]
             }
