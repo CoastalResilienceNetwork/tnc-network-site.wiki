@@ -110,6 +110,7 @@ Each subregion object is defined with the following properties:
 | `image` | string | A string designating the filename for the subregion's image in [assets/images/locations](https://github.com/CoastalResilienceNetwork/tnc-network-site/tree/develop/src/assets/images/locations). |
 | `mapUrl` | string | A string used as the link to the subregion site. |
 | `mapCenter` | array | An array of coordinates which plots the subregion's center as a marker on the Network Site map. |
+| `mapZoom` | number | A number that defines which zoom level the map will zoom to when the subregion is selected. |
 
 *Example*
 
@@ -127,14 +128,16 @@ Each subregion object is defined with the following properties:
                 "description": "The temperate southern coast of Australia is home to hundreds of bays and estuaries containing important habitats like shellfish reefs, mangrove forests, seagrass beds and saltmarshes. The Nature Conservancy Australia is working to repair these coastal habitats and restore their critical natural services with a current focus on shellfish reef restoration.",
                 "image": "victoria-australia.svg",
                 "mapUrl": "http://coastalresilience.org/project/victoria-australia/",
-                "mapCenter": [-37.81, 144.96]
+                "mapCenter": [-37.81, 144.96],
+                "mapZoom": 7,
             },
             {
                 "title": "Western Australia",
                 "description": "Restoration of marine habitats in the Peel region of Western Australia begins with outreach and data collection in order to visualize and prioritize efforts to protect valuable mangroves, salt marches, seagrasses, and shellfish reefs. This project in the Peel-Harvey estuary launches in March, 2018, with a series of workshops on different approaches to restore these marine habitats.",
                 "image": "western-australia.svg",
                 "mapUrl": "http://coastalresilience.org/project/western-australia/",
-                "mapCenter": [-31.95, 115.86]
+                "mapCenter": [-31.95, 115.86],
+                "mapZoom": 7,
             }
         ]
     }
